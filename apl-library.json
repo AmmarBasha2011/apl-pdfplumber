@@ -1,0 +1,20 @@
+{
+  "name": "pdfplumber",
+  "package": "pdfplumber",
+  "version": "1.0.0",
+  "title": "مكتبة pdfplumber — قراءة PDF للغة APL",
+  "description": "قراءة PDF. كلمات عربية للغة APL تلف حزمة pdfplumber.",
+  "entry": "pdfplumber_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pdfplumber"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pdfplumber"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pdfplumber"
+}
